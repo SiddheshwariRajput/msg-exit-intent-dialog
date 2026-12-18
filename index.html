@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A little welcome offer from Northstar.">
+  <meta name="author" content="MetaSkillGroup">
+  <title>Northstar | A Little Sunshine</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="page-shell">
+    <nav class="topbar">
+      <a class="brand" href="#">
+        <span class="brand-mark"><i class="fa-solid fa-sparkles"></i></span>
+        northstar<span class="brand-dot">.</span>
+      </a>
+      <a class="nav-link" href="#story">Our story</a>
+    </nav>
+
+    <section class="hero" id="story">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A brighter everyday</p>
+
+        <h1>
+          Good things<br>
+          are worth<br>
+          <em>coming back to.</em>
+        </h1>
+
+        <p class="intro">
+          Thoughtful little finds, made to bring a bit more joy
+          to your everyday routine.
+        </p>
+
+        <a class="primary-link" href="#collection">
+          Explore the collection
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="Illustration of a sunshine product">
+        <div class="sun-disc"></div>
+        <div class="art-shadow"></div>
+
+        <div class="product-card">
+          <div class="product-topline">
+            <span>N° 08</span>
+            <span>GOOD DAYS</span>
+          </div>
+
+          <div class="flower-art">
+            <span class="petal petal-one"></span>
+            <span class="petal petal-two"></span>
+            <span class="petal petal-three"></span>
+            <span class="petal petal-four"></span>
+            <span class="flower-center"></span>
+          </div>
+
+          <div class="product-name">
+            a little<br><strong>sunshine</strong>
+          </div>
+
+          <div class="product-bottom">MADE FOR THE MOMENT</div>
+        </div>
+
+        <span class="art-note note-one">a fresh start</span>
+        <span class="art-note note-two">✦ made with care</span>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div>
+        <p class="eyebrow">THE NORTHSTAR EDIT</p>
+        <h2>Small things. Good feelings.</h2>
+      </div>
+      <p>Find your next favourite and make the everyday feel special.</p>
+    </section>
+
+    <footer>
+      <span>northstar.</span>
+      <span>Made for the good in every day.</span>
+    </footer>
+  </main>
+
+  <dialog class="offer-dialog" id="offerDialog">
+    <button class="close-button" id="closeDialog" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="offer-visual">
+      <div class="visual-orbit orbit-one"></div>
+      <div class="visual-orbit orbit-two"></div>
+      <div class="visual-sun"><i class="fa-solid fa-sun"></i></div>
+
+      <div class="visual-copy">
+        <span>A LITTLE THANK-YOU</span>
+        <strong>Good things<br>are better<br>shared.</strong>
+        <small>YOUR NORTHSTAR MOMENT</small>
+      </div>
+
+      <span class="visual-spark spark-one">✳</span>
+      <span class="visual-spark spark-two">✦</span>
+    </div>
+
+    <div class="offer-content">
+      <p class="offer-kicker">BEFORE YOU GO</p>
+
+      <h2>Wait! Here's <em>15% off.</em></h2>
+
+      <p class="offer-description">
+        A little thank-you for stopping by.
+        Leave your email and we'll save a welcome treat for your next order.
+      </p>
+
+      <form class="signup-form" id="signupForm">
+        <label for="emailAddress">Your email address</label>
+
+        <div class="input-wrap">
+          <i class="fa-regular fa-envelope"></i>
+          <input
+            type="email"
+            id="emailAddress"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <button class="claim-button" type="submit">
+          Get my 15% off
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <p class="privacy-note">
+          <i class="fa-solid fa-lock"></i>
+          No spam, just the occasional good thing.
+        </p>
+      </form>
+
+      <div class="coupon-area" id="couponArea" hidden>
+        <p class="success-title">
+          <i class="fa-solid fa-circle-check"></i>
+          You're on the list!
+        </p>
+
+        <p class="success-copy">Here's your code. Use it at checkout.</p>
+
+        <div class="coupon-ticket">
+          <div>
+            <span>YOUR WELCOME CODE</span>
+            <strong id="couponCode">NORTHSTAR15</strong>
+          </div>
+
+          <button type="button" id="copyCoupon">
+            <i class="fa-regular fa-copy"></i>
+            <span>Copy</span>
+          </button>
+        </div>
+
+        <p class="copy-feedback" id="copyFeedback" role="status"></p>
+      </div>
+
+      <button class="no-thanks" id="noThanks" type="button">
+        No thanks, I'll pass
+      </button>
+    </div>
+  </dialog>
+</body>
+</html>
